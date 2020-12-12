@@ -1,6 +1,6 @@
 Testing
 
-```sshconfig
+```ssh-config
 
 HashKnownHosts yes
 
