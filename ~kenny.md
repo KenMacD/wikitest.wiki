@@ -1,1 +1,7 @@
 Testing
+
+```sshconfig
+
+HashKnownHosts yes
+
+```
